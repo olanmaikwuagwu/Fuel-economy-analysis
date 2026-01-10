@@ -7,15 +7,15 @@ The analysis demonstrates practical skills in data cleaning, analysis, visualiza
 
 The main goals of this analysis were to:
 
-Examine how fuel economy has changed across model years
+1. Examine how fuel economy has changed across model years
 
-Identify which vehicle characteristics most strongly impact MPG
+2. Identify which vehicle characteristics most strongly impact MPG
 
-Compare fuel efficiency across different regions of manufacture
+3. Compare fuel efficiency across different regions of manufacture
 
-Understand how engine design evolved over time
+4. Understand how engine design evolved over time
 
-Draw insights that connect technical analysis to real-world context
+5. Draw insights that connect technical analysis to real-world context
 
 ### Dataset
 
@@ -65,7 +65,7 @@ Seaborn – statistical visualizations
 
 -- Do different regions manufacture different types of vehicles?
 
--- How did engine characteristics such as horsepower and cylinders evolve over time?
+-- How did engine characteristics such as horsepower and cylinders evolve?
 
 ### Summary of Insights
 
@@ -76,7 +76,3 @@ Seaborn – statistical visualizations
 3. Japanese and European cars generally achieved higher fuel efficiency than American cars.
 
 As the years progressed, manufacturers shifted from larger, high-powered engines to smaller, more efficient designs, contributing to improved MPG.
-
-
-da.ipynb
-├── visu
