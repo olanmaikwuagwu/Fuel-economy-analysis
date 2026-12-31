@@ -55,17 +55,17 @@ Seaborn – statistical visualizations
 
 ### Key Analysis Questions
 
--- How has average fuel economy (MPG) changed over time?
+- How has average fuel economy (MPG) changed over time?
 
--- Which vehicle characteristics are most correlated with fuel efficiency?
+- Which vehicle characteristics are most correlated with fuel efficiency?
 
--- What is the relationship between vehicle weight and MPG?
+- What is the relationship between vehicle weight and MPG?
 
--- Are there differences in fuel economy by region of origin?
+- Are there differences in fuel economy by region of origin?
 
--- Do different regions manufacture different types of vehicles?
+- Do different regions manufacture different types of vehicles?
 
--- How did engine characteristics such as horsepower and cylinders evolve?
+- How did engine characteristics such as horsepower and cylinders evolve?
 
 ### Summary of Insights
 
